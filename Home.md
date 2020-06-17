@@ -4,7 +4,7 @@
 
 * ### [1 - Debrief]()
 * ### [2 - Problem posing]()
-* ### [3 - Solution]
+* ### [3 - Solution]()
 * ### 4 - Code
     * #### [4.1]()
     * #### [4.2]()
