@@ -41,3 +41,37 @@ What happens on the click events:
             section.style.display = 'none'
         })
 ```
+
+What happens on the server:
+```js
+async function projectsRoute(req, res) {
+
+  let options = {
+    // url: `https://api.spotify.com/v1/search?q=${artist}&type=track%2Cartist&market=US&limit=10&offset=5`,
+    method: 'GET',
+    headers: { Authorization: 'Bearer ' + req.query.token },
+  };
+  // gets the playlist metadata from the spotify api(title)
+  const playlist = await getDataFromSpotfy(
+    `https://api.spotify.com/v1/playlists/${req.query.id}`,
+    options
+  );
+  // gets the playlist tracks from the spotify api
+  const playlistTrackList = await getDataFromSpotfy(
+    `https://api.spotify.com/v1/playlists/${req.query.query}/tracks`,
+    options
+  );
+
+  // loops over playlist items and only returns tracks
+  const trackList = playlistTrackList.items.map((track) => {
+    return track.track;
+  });
+
+  // renders the project component with the right data
+  res.render(__dirname + '/view/components/project.ejs', {
+    trackData: trackList,
+    token: req.query.token,
+    playlistData: playlist,
+  });
+}
+```
