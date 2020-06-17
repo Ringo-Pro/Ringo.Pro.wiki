@@ -1,0 +1,3 @@
+![Schermafbeelding 2020-06-17 om 12 42 07](https://user-images.githubusercontent.com/47485018/84888708-fb3f4780-b097-11ea-90f3-ba526f862411.png)
+
+The goal of the music player is that users can click on a track and the music player starts playing the chosen track. It's also possible for users to scrub through the track, and adjust the volume. The challenge With the music players is that is had to be accessible form every page on the app, and it should keep the current state.
