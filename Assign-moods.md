@@ -1,4 +1,4 @@
-# Mood assignment
+# Assign moods
 
 # Introduction
 
