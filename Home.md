@@ -1,1 +1,3 @@
-# contents
+# Design rationale
+
+## Table of contents
