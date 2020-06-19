@@ -1,5 +1,3 @@
-# The problem
-
 The way that the sync industry currently works is that music supervisors have to do a lot of different things in a lot of different applications. They have to search for music, find the people who have the rights, contact them and dealing with all kind of different laws. This is a long, tedious and confusing process.
 
 [Ringo.pro](http://ringo.pro) wants to put all the required aspects in one platform: looking for music, making playlists and projects, see who they have to contact and which additional steps they have to take.
