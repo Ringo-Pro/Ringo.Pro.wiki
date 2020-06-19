@@ -1,5 +1,3 @@
-# Debriefing
-
 Jo and Marcel are working on an idea to make the life's of music supervisors a lot easier. A music supervisor is someone who combines music and visual media. This basically means a music supervisor is a qualified person who oversees all music related aspects of film, television, advertising, video games and other existing or emerging visual media platforms. The current way of finding music for visual media is time consuming and quite tedious. There are a lot of holes in information people in this branch have to deal with right now. Often it's unclear who owns the rights for a track. They also have to deal with many different laws depending on the countries.
 
 Music supervisors need to find out who they have to contact and how manually. That's why they want to make an _all in one_ platform for music supervisors. This platform goes by the name of Ringo.pro. Ringo is an online application where music supervisors can look for inspiration, listen to music, see detailed metadata about music, make and share playlists and projects. The platform also consist of the correct information about who a music supervisor has to contact.
